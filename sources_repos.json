@@ -1,0 +1,1362 @@
+{
+  "repos": [
+    "hafrey1/LunaTV-config",
+    "laoma528/awesome-zhuiju-free",
+    "hebijunge/tvbox-config",
+    "qianqikun/LunaTV-config",
+    "hkuc/tvbox-config",
+    "xingheyewang/tvbox-config",
+    "tel9980/LunaTV-config",
+    "zhangdw83/libretv-sources",
+    "leekale/libretv-sources",
+    "Yesbaiwan/OuonnkiTV-Source",
+    "longge83/tvbox-merged",
+    "hgtuj5688/tvbox-desktop",
+    "tongmaoa/LunaTV-config",
+    "shijianus/moontv-source",
+    "thevip001/tvbox-agg",
+    "katelya77/KatelyaTV",
+    "hululu007/yangmi2026",
+    "Stardm0/MoonTV",
+    "codelibs/fess",
+    "cluntop/tvbox",
+    "xiongjian83/TvBox",
+    "jo32/tvbox-silicon",
+    "yangxiaoge/tvbox_cust",
+    "Lightconer/tvbox-ysc-config",
+    "qist/tvbox",
+    "Ouonnki/OuonnkiTV",
+    "power721/alist-tvbox",
+    "XiaochangXu/AVBox",
+    "qfw66/xiugou-tv",
+    "7788dev/PandaTv",
+    "LibreSpark/LibreTV",
+    "magicblack/maccms_down",
+    "ZxxXinI/tvbox",
+    "ne7359/tvurl",
+    "fe-spark/EcoHub",
+    "wangshaojie/LibreTV-App",
+    "adminouyang/231006",
+    "zhaoruizhe81/AIIvideo",
+    "mylazily/ziyuanzhan",
+    "franksun1211/TVBOX",
+    "25175/tvyuan",
+    "mrgaoshuiquan/tvbox-config",
+    "ctowl2018/NewTV2",
+    "teaGod-s/UnBox",
+    "zongchenghuan0318/TVBox-fashion-UI",
+    "lizi94/watch-tv",
+    "hy5528/tvbox",
+    "TVboxorg/TVbox",
+    "har01d5/tvbox",
+    "muedsa/TvBox",
+    "ZxxXinI/tvbox-android4",
+    "kankejiang/CatClawVideo",
+    "jia070310/lemonTV-Film",
+    "enginJie/miraplay-mega",
+    "WDXwang/maccms-source-checker",
+    "jovian-zhibai/tvbox-sync-config",
+    "Warqiz/tvbox-config",
+    "xycvip/tvbox-ysc-config",
+    "larry-biu/tvbox-config",
+    "junhong044/tvbox-ysc-config",
+    "evenbsies/tvbox-harvest",
+    "allvinhsw/tvbox-vod",
+    "magicblack/maccms11",
+    "benson-singapore/cineo-flutter",
+    "zhang-wei-ye/bofangqi",
+    "pp771007/maccms-parser",
+    "zhoushun98/maccms-theme-tvideo",
+    "ly194589/quying-vod",
+    "shanhaiguanwu/qingying",
+    "pp771007/kazi",
+    "Tonyhilo/capyplayer-widgets",
+    "NotPeppa/simplecms",
+    "TANGZHUCC/tvbox-config",
+    "kousei416/tvbox-ysc-config",
+    "abu168888/tvbox-config",
+    "deli6250/tvbox-config",
+    "oiybu/tvbox-ysc-config",
+    "tian881020/tvbox-config",
+    "looomix/TVbox-Configs",
+    "greatyingzi/cms-source-health",
+    "ytzl1258/tvbox",
+    "ziyun0911/maccms12",
+    "lingxuxiaoyao/NovaTV",
+    "Mazzzor/maccms-play",
+    "niuniuizy8888/maccms10_niuniuzs",
+    "zapstiko/CVE-2026-116214",
+    "hackerxiaow/maccms-cf",
+    "ZxxXinI/online-video",
+    "fans163/tvbox-config",
+    "baymaxwf123/tvbox-config",
+    "hzxswjy/tvbox-config",
+    "testtestqq/tvbox-config",
+    "jeffwxg118-beep/tvbox-config",
+    "zhangxiansheng070422/tvbox-config",
+    "flybywind-1986/tvbox-config",
+    "kupaotang/my-tvbox-config",
+    "LDeom/TVBox-Config",
+    "arixx02/tvBoxConfiguration",
+    "tyuecode/TVBox-config",
+    "Jamin-f/tvbox-config",
+    "Xboy1101/tvbox-config",
+    "lcy0330/tvbox-config",
+    "aa3151036158/tvbox-config",
+    "freeformgrit/tvbox-config",
+    "runse365/tvbox-public-config",
+    "Willh92/TVBox-config",
+    "goolegoo414-png/tvbox-config",
+    "qy521cc/tvbox-config",
+    "dangtaotao123/tvbox-config",
+    "deshadow39-Tainwan/TVBox-Config",
+    "281049519/tvbox-live-config",
+    "joneylee1978-lab/my-tvbox-config",
+    "Bensonliu666/tvbox-config",
+    "loobinliu/tvbox-config",
+    "tw-lewis/tvbox-gen-configs",
+    "xutaocn/tvbox-config",
+    "royzhu36/TVBoxConfig",
+    "Leingy/tvbox-config",
+    "sexh9485/tvbox-config",
+    "fniks/tvbox-config",
+    "saitoh2688-web/tvbox-config",
+    "yw0603/my-tvbox-config",
+    "loonature/TVbox-Configs",
+    "zxzx888/tvbox-config",
+    "yudake/tvbox-config",
+    "hong992012/tvbox-config",
+    "yhc0701/tvbox-config",
+    "sirui369369/libretv-tvbox-config",
+    "secretwebmaster/maccms-payment",
+    "luiscms2026/maccmsGolang",
+    "wyf005/dgng-sources",
+    "limithacker/maccms_android",
+    "DEKVIW/maccms10-next",
+    "diedin1999/hghubx-maccms-sub",
+    "baohuyinsi/maccms",
+    "wangluoba12/maccms",
+    "maccms2023/maccms2023.github.io",
+    "combomax/okcinema-maccms-v10-ui",
+    "cccjt/film",
+    "DIAN-115/dian115-daily-signin",
+    "liuzhenwu593-droid/movie-app",
+    "yummbreaklegsquad/maccms11",
+    "1462316579/maccms10-go",
+    "iehong/libretv-app",
+    "ApiHuaQiPro/maccms.java",
+    "zxpzxp520/maccms-template",
+    "wpfseo/maccms-themes",
+    "m15136089189-creator/ai-maccms-template",
+    "93951070/-cms-java",
+    "lechance/maccms11"
+  ],
+  "meta": [
+    {
+      "full_name": "hafrey1/LunaTV-config",
+      "html_url": "https://github.com/hafrey1/LunaTV-config",
+      "stars": 4743,
+      "updated_at": "2026-12-23T17:10:04Z",
+      "description": "MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "laoma528/awesome-zhuiju-free",
+      "html_url": "https://github.com/laoma528/awesome-zhuiju-free",
+      "stars": 19185,
+      "updated_at": "2026-12-23T01:12:12Z",
+      "description": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "hebijunge/tvbox-config",
+      "html_url": "https://github.com/hebijunge/tvbox-config",
+      "stars": 87,
+      "updated_at": "2026-12-24T00:21:57Z",
+      "description": "TVBox 配置每日自动拉取合并（GitHub Actions）",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "qianqikun/LunaTV-config",
+      "html_url": "https://github.com/qianqikun/LunaTV-config",
+      "stars": 66,
+      "updated_at": "2026-12-23T20:23:33Z",
+      "description": "自用LunaTV-config源，每日自动检测API状态，可在自己的CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！！！自用JSON配置文件编辑器，Luna TV配置管理专用。",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "hkuc/tvbox-config",
+      "html_url": "https://github.com/hkuc/tvbox-config",
+      "stars": 41,
+      "updated_at": "2026-12-23T00:59:08Z",
+      "description": "自用 tvbox 配置,使用tv目录下的数字目录内的 urls.json 可以批量导入源。",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "xingheyewang/tvbox-config",
+      "html_url": "https://github.com/xingheyewang/tvbox-config",
+      "stars": 5,
+      "updated_at": "2026-12-24T00:41:50Z",
+      "description": "自用影视仓/TVBox 配置聚合，Actions 定时更新（无公告站）",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "tel9980/LunaTV-config",
+      "html_url": "https://github.com/tel9980/LunaTV-config",
+      "stars": 2,
+      "updated_at": "2026-12-23T21:52:34Z",
+      "description": "LunaTV源配置，每日自动检测API状态，该CORS-API仅为测试使用，请勿滥用！",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "zhangdw83/libretv-sources",
+      "html_url": "https://github.com/zhangdw83/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-24T00:08:53Z",
+      "description": "",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "leekale/libretv-sources",
+      "html_url": "https://github.com/leekale/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-23T23:40:03Z",
+      "description": "LibreTV 源清单体检与订阅发布（不存放任何影视内容）",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "Yesbaiwan/OuonnkiTV-Source",
+      "html_url": "https://github.com/Yesbaiwan/OuonnkiTV-Source",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "longge83/tvbox-merged",
+      "html_url": "https://github.com/longge83/tvbox-merged",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "hgtuj5688/tvbox-desktop",
+      "html_url": "https://github.com/hgtuj5688/tvbox-desktop",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "tongmaoa/LunaTV-config",
+      "html_url": "https://github.com/tongmaoa/LunaTV-config",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "shijianus/moontv-source",
+      "html_url": "https://github.com/shijianus/moontv-source",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "thevip001/tvbox-agg",
+      "html_url": "https://github.com/thevip001/tvbox-agg",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "katelya77/KatelyaTV",
+      "html_url": "https://github.com/katelya77/KatelyaTV",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "hululu007/yangmi2026",
+      "html_url": "https://github.com/hululu007/yangmi2026",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "Stardm0/MoonTV",
+      "html_url": "https://github.com/Stardm0/MoonTV",
+      "stars": 0,
+      "updated_at": "",
+      "description": "",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "codelibs/fess",
+      "html_url": "https://github.com/codelibs/fess",
+      "stars": 1167,
+      "updated_at": "2026-12-24T00:52:54Z",
+      "description": "Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20",
+      "language": "Java",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "cluntop/tvbox",
+      "html_url": "https://github.com/cluntop/tvbox",
+      "stars": 830,
+      "updated_at": "2026-12-24T00:00:53Z",
+      "description": "TVBox Interface / TVBox 接口 / OK影视",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "xiongjian83/TvBox",
+      "html_url": "https://github.com/xiongjian83/TvBox",
+      "stars": 726,
+      "updated_at": "2026-12-23T22:46:23Z",
+      "description": "TvBox",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "jo32/tvbox-silicon",
+      "html_url": "https://github.com/jo32/tvbox-silicon",
+      "stars": 856,
+      "updated_at": "2026-12-23T21:34:07Z",
+      "description": "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac.",
+      "language": "Swift",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "yangxiaoge/tvbox_cust",
+      "html_url": "https://github.com/yangxiaoge/tvbox_cust",
+      "stars": 670,
+      "updated_at": "2026-12-23T21:14:58Z",
+      "description": "仅自用，有问题概不负责⚠️📢",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "Lightconer/tvbox-ysc-config",
+      "html_url": "https://github.com/Lightconer/tvbox-ysc-config",
+      "stars": 834,
+      "updated_at": "2026-12-23T19:47:02Z",
+      "description": "影视仓/TVBox 配置聚合，GitHub Actions 每日自动更新（肥猫/饭太硬/王二小/讴歌等10源）",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "qist/tvbox",
+      "html_url": "https://github.com/qist/tvbox",
+      "stars": 14126,
+      "updated_at": "2026-12-23T12:24:59Z",
+      "description": "OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "Ouonnki/OuonnkiTV",
+      "html_url": "https://github.com/Ouonnki/OuonnkiTV",
+      "stars": 1368,
+      "updated_at": "2026-12-23T05:44:09Z",
+      "description": "Ouonnki TV —— 一键搭建个人影视站，支持Vercel自动部署，基于LibreTV修改",
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "power721/alist-tvbox",
+      "html_url": "https://github.com/power721/alist-tvbox",
+      "stars": 3207,
+      "updated_at": "2026-12-23T00:00:59Z",
+      "description": "AList proxy server for TvBox, support playlist and search. ",
+      "language": "Java",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "XiaochangXu/AVBox",
+      "html_url": "https://github.com/XiaochangXu/AVBox",
+      "stars": 972,
+      "updated_at": "2026-12-22T02:34:45Z",
+      "description": "使用 Material Design 3 全新设计的多平台 TVBox",
+      "language": "Kotlin",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "qfw66/xiugou-tv",
+      "html_url": "https://github.com/qfw66/xiugou-tv",
+      "stars": 721,
+      "updated_at": "2026-12-21T16:22:30Z",
+      "description": "修狗TV · Tvbox电脑版 Windows 桌面端影视聚合播放器",
+      "language": "Dart",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "7788dev/PandaTv",
+      "html_url": "https://github.com/7788dev/PandaTv",
+      "stars": 1730,
+      "updated_at": "2026-12-21T10:37:07Z",
+      "description": "【PandaTv】 面向 Windows、macOS、Linux、Android 手机/平板/TV、iPhone 与 iPad 的开源免费看剧影视客户端，支持全端多彩实时弹幕与电视自定义 TVBox 路线",
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "LibreSpark/LibreTV",
+      "html_url": "https://github.com/LibreSpark/LibreTV",
+      "stars": 28171,
+      "updated_at": "2026-12-20T08:50:33Z",
+      "description": "一分钟搭建影视站，支持Docker等部署方式",
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "magicblack/maccms_down",
+      "html_url": "https://github.com/magicblack/maccms_down",
+      "stars": 707,
+      "updated_at": "2026-11-26T09:35:25Z",
+      "description": "苹果CMS官方官网,苹果cmsv10,苹果cmsv8,maccms官方程序下载！方便新手使用！最新完整程序包+更新包！ 随时更新！",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "ZxxXinI/tvbox",
+      "html_url": "https://github.com/ZxxXinI/tvbox",
+      "stars": 340,
+      "updated_at": "2026-12-22T12:22:43Z",
+      "description": "面向 Android 9+ 电视盒子与 Android TV 的影视播放应用，支持电视直播、电影点播、平台直播及遥控器操作。内置多条播放源",
+      "language": "Kotlin",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "ne7359/tvurl",
+      "html_url": "https://github.com/ne7359/tvurl",
+      "stars": 313,
+      "updated_at": "2026-12-23T21:19:29Z",
+      "description": "OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "fe-spark/EcoHub",
+      "html_url": "https://github.com/fe-spark/EcoHub",
+      "stars": 281,
+      "updated_at": "2026-12-23T14:05:03Z",
+      "description": "全栈自托管多源影视采集与聚合平台，支持公开建站与私有部署，涵盖 Web 观影站点、管理后台及 EcoHub 原生端 / TVBox / MacCMS 多端订阅",
+      "language": "Go",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "wangshaojie/LibreTV-App",
+      "html_url": "https://github.com/wangshaojie/LibreTV-App",
+      "stars": 276,
+      "updated_at": "2026-12-23T09:18:53Z",
+      "description": "基于 LibreTV 的非官方跨平台客户端。Windows 免安装版与 Android 版「静观 TV」均已发布。",
+      "language": "TypeScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "adminouyang/231006",
+      "html_url": "https://github.com/adminouyang/231006",
+      "stars": 267,
+      "updated_at": "2026-12-24T00:28:04Z",
+      "description": "主要搜集tvbox配置文件",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "zhaoruizhe81/AIIvideo",
+      "html_url": "https://github.com/zhaoruizhe81/AIIvideo",
+      "stars": 265,
+      "updated_at": "2026-12-22T06:37:39Z",
+      "description": "安卓播放器壳 · 不带任何内容源，用户自带声明式源配置 · 类似 TVBox 的思路，区别是源为 JSON 配置而非可执行脚本 · 含自建账号后端（收藏/观看历史跨设备同步）",
+      "language": "Java",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "mylazily/ziyuanzhan",
+      "html_url": "https://github.com/mylazily/ziyuanzhan",
+      "stars": 257,
+      "updated_at": "2026-12-23T22:47:03Z",
+      "description": "资源站,影视资源站与采集站聚集和收集平台。实时监控全网主流影视类、视频类采集联盟的播放源、视频源接口可用性支持libretv，moontvplus，maccms等",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "franksun1211/TVBOX",
+      "html_url": "https://github.com/franksun1211/TVBOX",
+      "stars": 235,
+      "updated_at": "2026-12-22T11:52:16Z",
+      "description": "",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "25175/tvyuan",
+      "html_url": "https://github.com/25175/tvyuan",
+      "stars": 216,
+      "updated_at": "2026-12-23T21:01:41Z",
+      "description": "TVbox源聚合",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "mrgaoshuiquan/tvbox-config",
+      "html_url": "https://github.com/mrgaoshuiquan/tvbox-config",
+      "stars": 215,
+      "updated_at": "2026-12-21T21:18:04Z",
+      "description": "📺个人自用影视仓/TVBox-config 配置文件，基于“饭太硬”大神版修改。聚合影视、直播、体育等全品类资源，集成自定义 Spider 。🎬",
+      "language": null,
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "ctowl2018/NewTV2",
+      "html_url": "https://github.com/ctowl2018/NewTV2",
+      "stars": 209,
+      "updated_at": "2026-12-23T01:44:33Z",
+      "description": "基于 FongMi/TV 5.8.7 的深度定制TVBOX空壳，首页引入TMDB、豆瓣刮削机制，重构了首页、片库、详情、播放与搜索体验",
+      "language": "Java",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "teaGod-s/UnBox",
+      "html_url": "https://github.com/teaGod-s/UnBox",
+      "stars": 176,
+      "updated_at": "2026-12-23T22:37:41Z",
+      "description": "兼容Tvbox源的桌面播放客户端",
+      "language": "Go",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "zongchenghuan0318/TVBox-fashion-UI",
+      "html_url": "https://github.com/zongchenghuan0318/TVBox-fashion-UI",
+      "stars": 146,
+      "updated_at": "2026-12-22T15:59:27Z",
+      "description": "Z影视｜基于 TVBoxOSC 二次开发的多源聚合影视客户端，免费视频播放器(影视仓和TVBox的衍生产品）（Android 电视/盒子/横屏手机），andriod手机和电视均可使用。首页豆瓣推荐+多源兜底，搜索源默认全选并按优先级聚合，收",
+      "language": "Java",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "lizi94/watch-tv",
+      "html_url": "https://github.com/lizi94/watch-tv",
+      "stars": 120,
+      "updated_at": "2026-12-22T11:58:30Z",
+      "description": "TvBox衍生项目「FongMi/TV 长辈版」：TV / 手机双端适老化改造（GPL-3.0）",
+      "language": "Java",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "hy5528/tvbox",
+      "html_url": "https://github.com/hy5528/tvbox",
+      "stars": 102,
+      "updated_at": "2026-12-23T09:56:49Z",
+      "description": "tvbox自用源",
+      "language": "JavaScript",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "TVboxorg/TVbox",
+      "html_url": "https://github.com/TVboxorg/TVbox",
+      "stars": 79,
+      "updated_at": "2026-12-23T22:29:08Z",
+      "description": "TVBox 接口汇总与可用性探测 · 官网 https://www.tvbox.org/",
+      "language": "Python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "har01d5/tvbox",
+      "html_url": "https://github.com/har01d5/tvbox",
+      "stars": 76,
+      "updated_at": "2026-12-23T12:11:55Z",
+      "description": "TvBox网络资源",
+      "language": "HTML",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "muedsa/TvBox",
+      "html_url": "https://github.com/muedsa/TvBox",
+      "stars": 71,
+      "updated_at": "2026-12-23T20:42:14Z",
+      "description": "A plug-in media container for Android TV | 为AndroidTV提供一个插件化的媒体容器",
+      "language": "Kotlin",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "ZxxXinI/tvbox-android4",
+      "html_url": "https://github.com/ZxxXinI/tvbox-android4",
+      "stars": 63,
+      "updated_at": "2026-12-24T00:24:40Z",
+      "description": "TVBox4.1+｜适配 Android 4.1+ 电视盒子和投影仪的影视播放器，支持遥控器操作、多源搜索、断点续播和手机扫码搜片。",
+      "language": "Java",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "kankejiang/CatClawVideo",
+      "html_url": "https://github.com/kankejiang/CatClawVideo",
+      "stars": 62,
+      "updated_at": "2026-12-23T01:08:45Z",
+      "description": "猫爪视频 - 视频播放器（MacCMS / TVBox 片源接入）",
+      "language": "HTML",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "full_name": "jia070310/lemonTV-Film",
+      "html_url": "https://github.com/jia070310/lemonTV-Film",
+      "stars": 56,
+      "updated_at": "2026-12-19T13:00:47Z",
+      "description": "一款在手机和电视上看影视剧的安卓TV APP，前端支持安卓TV，后端服务器是MACCMS影视服务"
+    },
+    {
+      "full_name": "enginJie/miraplay-mega",
+      "html_url": "https://github.com/enginJie/miraplay-mega",
+      "stars": 29,
+      "updated_at": "2026-10-10T14:25:39Z",
+      "description": "无敌聚合源 · 真果鉴 12 源 + MacCMS 18 站的 MiraPlay / CatPawOpen 适配（Node，不依赖 Python）"
+    },
+    {
+      "full_name": "WDXwang/maccms-source-checker",
+      "html_url": "https://github.com/WDXwang/maccms-source-checker",
+      "stars": 24,
+      "updated_at": "2026-12-23T06:26:01Z",
+      "description": "每日从社区开源项目收集苹果CMS采集接口，实测验证可用性，自动生成TVBox配置与LibreTV数据源"
+    },
+    {
+      "full_name": "jovian-zhibai/tvbox-sync-config",
+      "html_url": "https://github.com/jovian-zhibai/tvbox-sync-config",
+      "stars": 22,
+      "updated_at": "2026-12-24T00:59:02Z",
+      "description": "影视仓/TVBox 配置聚合，GitHub Actions 每日自动更新（20 源，自动发现 + 健康检查）"
+    },
+    {
+      "full_name": "Warqiz/tvbox-config",
+      "html_url": "https://github.com/Warqiz/tvbox-config",
+      "stars": 22,
+      "updated_at": "2026-12-21T02:32:55Z",
+      "description": "Marco Movie 自维护片源配置"
+    },
+    {
+      "full_name": "xycvip/tvbox-ysc-config",
+      "html_url": "https://github.com/xycvip/tvbox-ysc-config",
+      "stars": 12,
+      "updated_at": "2026-12-23T20:07:43Z",
+      "description": "影视仓/TVBox 配置聚合，GitHub Actions 每日自动更新"
+    },
+    {
+      "full_name": "larry-biu/tvbox-config",
+      "html_url": "https://github.com/larry-biu/tvbox-config",
+      "stars": 9,
+      "updated_at": "2026-12-23T23:14:42Z",
+      "description": "家庭影视仓、TVBox 与 FongMi 自管配置及直播发布入口"
+    },
+    {
+      "full_name": "junhong044/tvbox-ysc-config",
+      "html_url": "https://github.com/junhong044/tvbox-ysc-config",
+      "stars": 9,
+      "updated_at": "2026-12-23T19:47:33Z",
+      "description": "影视仓/TVBox 专属源 - GitHub Actions 每日自动更新"
+    },
+    {
+      "full_name": "evenbsies/tvbox-harvest",
+      "html_url": "https://github.com/evenbsies/tvbox-harvest",
+      "stars": 8,
+      "updated_at": "2026-12-23T23:12:41Z",
+      "description": "从 GitHub Issue 提交站点，由 Actions 采集点播源并生成 TVBox 可订阅的 JSON。四级适配器（MacCMS API / 自定义 JSON / SSR HTML / 运行时嗅探），成人与博彩内容双层过滤，只发布地址"
+    },
+    {
+      "full_name": "allvinhsw/tvbox-vod",
+      "html_url": "https://github.com/allvinhsw/tvbox-vod",
+      "stars": 5,
+      "updated_at": "2026-12-23T23:51:38Z",
+      "description": "影视仓/TVBox 点播源：自动探测可用的 maccms 采集站，生成纯 JSON 接口订阅地址"
+    },
+    {
+      "full_name": "magicblack/maccms11",
+      "html_url": "https://github.com/magicblack/maccms11",
+      "stars": 5,
+      "updated_at": "2026-12-09T16:24:58Z",
+      "description": "V11最新版本"
+    },
+    {
+      "full_name": "benson-singapore/cineo-flutter",
+      "html_url": "https://github.com/benson-singapore/cineo-flutter",
+      "stars": 4,
+      "updated_at": "2026-12-15T14:29:22Z",
+      "description": "A Flutter media discovery and playback app for MacCMS-compatible sources, with an on-device library and watch history. /"
+    },
+    {
+      "full_name": "zhang-wei-ye/bofangqi",
+      "html_url": "https://github.com/zhang-wei-ye/bofangqi",
+      "stars": 3,
+      "updated_at": "2026-11-07T11:46:35Z",
+      "description": "播放一烨 - Flutter 影视播放器，苹果CMS多源聚合搜索 / Flutter video player for Android with MacCMS API"
+    },
+    {
+      "full_name": "pp771007/maccms-parser",
+      "html_url": "https://github.com/pp771007/maccms-parser",
+      "stars": 3,
+      "updated_at": "2026-10-28T09:13:24Z",
+      "description": "蘋果CMS (MacCMS v10) 影片聚合網頁版 — 多站搜尋、內建播放器、會員帳號、歷史/收藏跨裝置同步;Docker 一行自架,與 Android 版 kazi 共用帳號"
+    },
+    {
+      "full_name": "zhoushun98/maccms-theme-tvideo",
+      "html_url": "https://github.com/zhoushun98/maccms-theme-tvideo",
+      "stars": 3,
+      "updated_at": "2026-10-17T18:57:08Z",
+      "description": "maccms10（苹果CMS）深色响应式视频主题：PC + H5 一套模板，附 DPlayer 增强补丁"
+    },
+    {
+      "full_name": "ly194589/quying-vod",
+      "html_url": "https://github.com/ly194589/quying-vod",
+      "stars": 2,
+      "updated_at": "2026-12-23T23:57:50Z",
+      "description": "趣影 VOD：4K/暴风双线路聚合片库，TVBox/MacCMS 兼容，Node.js + MySQL/SQLite"
+    },
+    {
+      "full_name": "shanhaiguanwu/qingying",
+      "html_url": "https://github.com/shanhaiguanwu/qingying",
+      "stars": 2,
+      "updated_at": "2026-12-22T12:27:02Z",
+      "description": "清影：Android 与 Windows 播放和片库客户端，支持多源直连、自配 MacCMS、本地文件与离线缓存。"
+    },
+    {
+      "full_name": "pp771007/kazi",
+      "html_url": "https://github.com/pp771007/kazi",
+      "stars": 2,
+      "updated_at": "2026-10-16T03:13:04Z",
+      "description": "原生 Android MacCMS 聚合播放器：多站搜尋、聚合來源、電視盒遙控、手機遠端遙控"
+    },
+    {
+      "full_name": "Tonyhilo/capyplayer-widgets",
+      "html_url": "https://github.com/Tonyhilo/capyplayer-widgets",
+      "stars": 2,
+      "updated_at": "2026-10-01T02:37:38Z",
+      "description": "CapyPlayer 组件集：苹果CMS(maccms) 站群通用适配器 + 红果短剧"
+    },
+    {
+      "full_name": "NotPeppa/simplecms",
+      "html_url": "https://github.com/NotPeppa/simplecms",
+      "stars": 2,
+      "updated_at": "2026-08-22T15:34:41Z",
+      "description": "因为maccms投毒，所以参考maccms，做了个新的"
+    },
+    {
+      "full_name": "TANGZHUCC/tvbox-config",
+      "html_url": "https://github.com/TANGZHUCC/tvbox-config",
+      "stars": 1,
+      "updated_at": "2026-12-24T00:16:25Z",
+      "description": "TVBox 自维护接口管线"
+    },
+    {
+      "full_name": "kousei416/tvbox-ysc-config",
+      "html_url": "https://github.com/kousei416/tvbox-ysc-config",
+      "stars": 1,
+      "updated_at": "2026-12-23T19:47:31Z",
+      "description": "影视仓/TVBox 配置聚合（每日自动更新）"
+    },
+    {
+      "full_name": "abu168888/tvbox-config",
+      "html_url": "https://github.com/abu168888/tvbox-config",
+      "stars": 1,
+      "updated_at": "2026-12-23T19:10:26Z",
+      "description": ""
+    },
+    {
+      "full_name": "deli6250/tvbox-config",
+      "html_url": "https://github.com/deli6250/tvbox-config",
+      "stars": 1,
+      "updated_at": "2026-12-23T17:32:21Z",
+      "description": "TVBox 配置接口静态托管（GitHub Pages）"
+    },
+    {
+      "full_name": "oiybu/tvbox-ysc-config",
+      "html_url": "https://github.com/oiybu/tvbox-ysc-config",
+      "stars": 1,
+      "updated_at": "2026-12-23T14:50:20Z",
+      "description": "自建源清单，GitHub Actions 每日自动探活更新；输出影视 / 动漫合并订阅"
+    },
+    {
+      "full_name": "tian881020/tvbox-config",
+      "html_url": "https://github.com/tian881020/tvbox-config",
+      "stars": 1,
+      "updated_at": "2026-12-23T14:42:45Z",
+      "description": ""
+    },
+    {
+      "full_name": "looomix/TVbox-Configs",
+      "html_url": "https://github.com/looomix/TVbox-Configs",
+      "stars": 1,
+      "updated_at": "2026-12-23T21:15:19Z",
+      "description": "TVBox config generator: aggregates public source lists, probes endpoints and publishes multi-client subscriptions."
+    },
+    {
+      "full_name": "greatyingzi/cms-source-health",
+      "html_url": "https://github.com/greatyingzi/cms-source-health",
+      "stars": 1,
+      "updated_at": "2026-12-23T22:46:40Z",
+      "description": "Health checker for macCMS 采集站 interfaces (overseas vantage; outputs sources.json / dead.txt)"
+    },
+    {
+      "full_name": "ytzl1258/tvbox",
+      "html_url": "https://github.com/ytzl1258/tvbox",
+      "stars": 1,
+      "updated_at": "2026-12-16T06:20:23Z",
+      "description": "TVBox MacCMS direct spider config"
+    },
+    {
+      "full_name": "ziyun0911/maccms12",
+      "html_url": "https://github.com/ziyun0911/maccms12",
+      "stars": 1,
+      "updated_at": "2026-12-14T17:29:55Z",
+      "description": "苹果CMS程序是一套采用PHP+MYSQL环境下运行的完善而强大的快速建站系统。经过近多年的开发经验和技术积累，苹果CMS程序已逐步走向成熟，在易用性和功能上已经成为同行中的佼佼者。程序体积小->优化程序代码，运行速度快->高效的缓存处理，"
+    },
+    {
+      "full_name": "lingxuxiaoyao/NovaTV",
+      "html_url": "https://github.com/lingxuxiaoyao/NovaTV",
+      "stars": 1,
+      "updated_at": "2026-12-11T09:49:40Z",
+      "description": "🎬 NovaTV：基于 MoonTV 深度优化的开源跨平台影视聚合播放器。支持苹果CMS (MacCMS V10) 多源并发搜索、M3U8 自动测速换源、HLS 在线播放、智能去广告与播放进度多端同步，支持 Docker、Vercel、Cl"
+    },
+    {
+      "full_name": "Mazzzor/maccms-play",
+      "html_url": "https://github.com/Mazzzor/maccms-play",
+      "stars": 1,
+      "updated_at": "2026-12-10T13:58:48Z",
+      "description": "M3Lite — 轻量 M3U8 播放器（PHP），带后台管理与解析接口"
+    },
+    {
+      "full_name": "niuniuizy8888/maccms10_niuniuzs",
+      "html_url": "https://github.com/niuniuizy8888/maccms10_niuniuzs",
+      "stars": 1,
+      "updated_at": "2026-11-17T00:59:30Z",
+      "description": ""
+    },
+    {
+      "full_name": "zapstiko/CVE-2026-116214",
+      "html_url": "https://github.com/zapstiko/CVE-2026-116214",
+      "stars": 1,
+      "updated_at": "2026-11-06T03:21:08Z",
+      "description": "CVE-2026-116214: unauthenticated account takeover in MacCMS v10 via an unbound password-recovery code. Full technical wr"
+    },
+    {
+      "full_name": "hackerxiaow/maccms-cf",
+      "html_url": "https://github.com/hackerxiaow/maccms-cf",
+      "stars": 1,
+      "updated_at": "2026-10-21T13:44:46Z",
+      "description": "MacCMS 云原生重构版本 (Cloudflare Worker + Pages + D1 + 海螺主题 Conch_M003)"
+    },
+    {
+      "full_name": "ZxxXinI/online-video",
+      "html_url": "https://github.com/ZxxXinI/online-video",
+      "stars": 1,
+      "updated_at": "2026-08-09T08:13:48Z",
+      "description": "响应式在线影院：MacCMS 多线路、热播推荐与 HLS 播放"
+    },
+    {
+      "full_name": "fans163/tvbox-config",
+      "html_url": "https://github.com/fans163/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T23:55:10Z",
+      "description": "TVBox/OK影视 配置聚合：每日自动检测上游源，输出多仓配置"
+    },
+    {
+      "full_name": "baymaxwf123/tvbox-config",
+      "html_url": "https://github.com/baymaxwf123/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T23:38:34Z",
+      "description": "TVBox ???:????? + ???,??????"
+    },
+    {
+      "full_name": "hzxswjy/tvbox-config",
+      "html_url": "https://github.com/hzxswjy/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T23:23:18Z",
+      "description": "TVBox static config for MiTV3S-48 (Android 4.4) - zero server"
+    },
+    {
+      "full_name": "testtestqq/tvbox-config",
+      "html_url": "https://github.com/testtestqq/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T23:17:25Z",
+      "description": ""
+    },
+    {
+      "full_name": "jeffwxg118-beep/tvbox-config",
+      "html_url": "https://github.com/jeffwxg118-beep/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T23:11:14Z",
+      "description": ""
+    },
+    {
+      "full_name": "zhangxiansheng070422/tvbox-config",
+      "html_url": "https://github.com/zhangxiansheng070422/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T23:11:03Z",
+      "description": "TVBox 配置（个人使用）"
+    },
+    {
+      "full_name": "flybywind-1986/tvbox-config",
+      "html_url": "https://github.com/flybywind-1986/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T22:49:54Z",
+      "description": "tvbox-config"
+    },
+    {
+      "full_name": "kupaotang/my-tvbox-config",
+      "html_url": "https://github.com/kupaotang/my-tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T22:32:52Z",
+      "description": "Personal TV configuration updater"
+    },
+    {
+      "full_name": "LDeom/TVBox-Config",
+      "html_url": "https://github.com/LDeom/TVBox-Config",
+      "stars": 0,
+      "updated_at": "2026-12-23T22:17:41Z",
+      "description": ""
+    },
+    {
+      "full_name": "arixx02/tvBoxConfiguration",
+      "html_url": "https://github.com/arixx02/tvBoxConfiguration",
+      "stars": 0,
+      "updated_at": "2026-12-23T22:04:36Z",
+      "description": "Skills and documentation to configure tv box with an agent of choice."
+    },
+    {
+      "full_name": "tyuecode/TVBox-config",
+      "html_url": "https://github.com/tyuecode/TVBox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T21:55:22Z",
+      "description": ""
+    },
+    {
+      "full_name": "Jamin-f/tvbox-config",
+      "html_url": "https://github.com/Jamin-f/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T21:45:34Z",
+      "description": "NAS auto-synced TVBox config (backup CDN channel)"
+    },
+    {
+      "full_name": "Xboy1101/tvbox-config",
+      "html_url": "https://github.com/Xboy1101/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T20:59:54Z",
+      "description": "TVBoxOSC config: 56 VOD sites + CCTV and satellite multi-source live lists, updated regularly"
+    },
+    {
+      "full_name": "lcy0330/tvbox-config",
+      "html_url": "https://github.com/lcy0330/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T19:51:16Z",
+      "description": "影视接口"
+    },
+    {
+      "full_name": "aa3151036158/tvbox-config",
+      "html_url": "https://github.com/aa3151036158/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T19:50:21Z",
+      "description": ""
+    },
+    {
+      "full_name": "freeformgrit/tvbox-config",
+      "html_url": "https://github.com/freeformgrit/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T19:46:25Z",
+      "description": "一些电视播放源"
+    },
+    {
+      "full_name": "runse365/tvbox-public-config",
+      "html_url": "https://github.com/runse365/tvbox-public-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T17:37:53Z",
+      "description": ""
+    },
+    {
+      "full_name": "Willh92/TVBox-config",
+      "html_url": "https://github.com/Willh92/TVBox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T14:23:19Z",
+      "description": "tv-box 自用配置"
+    },
+    {
+      "full_name": "goolegoo414-png/tvbox-config",
+      "html_url": "https://github.com/goolegoo414-png/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T14:15:55Z",
+      "description": "TVBox config, verified playable sources"
+    },
+    {
+      "full_name": "qy521cc/tvbox-config",
+      "html_url": "https://github.com/qy521cc/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T13:50:32Z",
+      "description": "TVBox 精选可用源订阅配置"
+    },
+    {
+      "full_name": "dangtaotao123/tvbox-config",
+      "html_url": "https://github.com/dangtaotao123/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T13:38:28Z",
+      "description": ""
+    },
+    {
+      "full_name": "deshadow39-Tainwan/TVBox-Config",
+      "html_url": "https://github.com/deshadow39-Tainwan/TVBox-Config",
+      "stars": 0,
+      "updated_at": "2026-12-23T11:24:44Z",
+      "description": ""
+    },
+    {
+      "full_name": "281049519/tvbox-live-config",
+      "html_url": "https://github.com/281049519/tvbox-live-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T11:03:00Z",
+      "description": "Generated TVBox configuration only. Source generator is maintained separately."
+    },
+    {
+      "full_name": "joneylee1978-lab/my-tvbox-config",
+      "html_url": "https://github.com/joneylee1978-lab/my-tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T07:23:35Z",
+      "description": ""
+    },
+    {
+      "full_name": "Bensonliu666/tvbox-config",
+      "html_url": "https://github.com/Bensonliu666/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T06:02:13Z",
+      "description": "TVBox configuration with self-hosted assets"
+    },
+    {
+      "full_name": "loobinliu/tvbox-config",
+      "html_url": "https://github.com/loobinliu/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T05:09:12Z",
+      "description": "自己的tvbox配置管理"
+    },
+    {
+      "full_name": "tw-lewis/tvbox-gen-configs",
+      "html_url": "https://github.com/tw-lewis/tvbox-gen-configs",
+      "stars": 0,
+      "updated_at": "2026-12-23T04:33:56Z",
+      "description": "tvbox源"
+    },
+    {
+      "full_name": "xutaocn/tvbox-config",
+      "html_url": "https://github.com/xutaocn/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-23T02:45:49Z",
+      "description": "TVBox 配置，每日 06:30 自动更新（净化版）"
+    },
+    {
+      "full_name": "royzhu36/TVBoxConfig",
+      "html_url": "https://github.com/royzhu36/TVBoxConfig",
+      "stars": 0,
+      "updated_at": "2026-12-23T02:09:46Z",
+      "description": "TVBox 直播点播配置"
+    },
+    {
+      "full_name": "Leingy/tvbox-config",
+      "html_url": "https://github.com/Leingy/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-24T01:00:03Z",
+      "description": ""
+    },
+    {
+      "full_name": "sexh9485/tvbox-config",
+      "html_url": "https://github.com/sexh9485/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-22T14:48:57Z",
+      "description": "TVBox / MyDouyin 影视订阅配置（内置 CineFlow 源包）"
+    },
+    {
+      "full_name": "fniks/tvbox-config",
+      "html_url": "https://github.com/fniks/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-22T06:16:35Z",
+      "description": "自用 TVBox 接口配置"
+    },
+    {
+      "full_name": "saitoh2688-web/tvbox-config",
+      "html_url": "https://github.com/saitoh2688-web/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-21T15:05:24Z",
+      "description": ""
+    },
+    {
+      "full_name": "yw0603/my-tvbox-config",
+      "html_url": "https://github.com/yw0603/my-tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-21T14:49:50Z",
+      "description": "影视仓 6.1.7 JSON 配置"
+    },
+    {
+      "full_name": "loonature/TVbox-Configs",
+      "html_url": "https://github.com/loonature/TVbox-Configs",
+      "stars": 0,
+      "updated_at": "2026-12-20T19:55:11Z",
+      "description": "聚合公开视频接口，探活、去重、分类后生成 TVBox / 影视仓 / MoonTV 可直接导入的订阅文件"
+    },
+    {
+      "full_name": "zxzx888/tvbox-config",
+      "html_url": "https://github.com/zxzx888/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-20T18:06:37Z",
+      "description": ""
+    },
+    {
+      "full_name": "yudake/tvbox-config",
+      "html_url": "https://github.com/yudake/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-20T06:50:37Z",
+      "description": ""
+    },
+    {
+      "full_name": "hong992012/tvbox-config",
+      "html_url": "https://github.com/hong992012/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-20T00:00:24Z",
+      "description": ""
+    },
+    {
+      "full_name": "yhc0701/tvbox-config",
+      "html_url": "https://github.com/yhc0701/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-19T10:18:45Z",
+      "description": "TVBox 优选整合配置（2026-12-19 实测生成，主配置 + 备用多仓）"
+    },
+    {
+      "full_name": "sirui369369/libretv-tvbox-config",
+      "html_url": "https://github.com/sirui369369/libretv-tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-19T09:27:16Z",
+      "description": "LibreTV / TVBox 点播与直播配置（2026-12-19）"
+    },
+    {
+      "full_name": "secretwebmaster/maccms-payment",
+      "html_url": "https://github.com/secretwebmaster/maccms-payment",
+      "stars": 0,
+      "updated_at": "2026-12-23T02:25:58Z",
+      "description": "maccms 通用支付接口"
+    },
+    {
+      "full_name": "luiscms2026/maccmsGolang",
+      "html_url": "https://github.com/luiscms2026/maccmsGolang",
+      "stars": 0,
+      "updated_at": "2026-12-23T05:33:12Z",
+      "description": ""
+    },
+    {
+      "full_name": "wyf005/dgng-sources",
+      "html_url": "https://github.com/wyf005/dgng-sources",
+      "stars": 0,
+      "updated_at": "2026-12-21T09:13:18Z",
+      "description": "DGNG 源监控与订阅生成：定时探测 maccms 采集源可用性，输出订阅文件与看板"
+    },
+    {
+      "full_name": "limithacker/maccms_android",
+      "html_url": "https://github.com/limithacker/maccms_android",
+      "stars": 0,
+      "updated_at": "2026-12-19T19:46:10Z",
+      "description": "A lightweight Android client for maccms10-compatible VOD APIs. Browse, stream and download m3u8 content from sources you"
+    },
+    {
+      "full_name": "DEKVIW/maccms10-next",
+      "html_url": "https://github.com/DEKVIW/maccms10-next",
+      "stars": 0,
+      "updated_at": "2026-12-19T07:50:13Z",
+      "description": ""
+    },
+    {
+      "full_name": "diedin1999/hghubx-maccms-sub",
+      "html_url": "https://github.com/diedin1999/hghubx-maccms-sub",
+      "stars": 0,
+      "updated_at": "2026-12-17T19:41:07Z",
+      "description": "HGhubX MacCMS api_site subscription for poisonhs/HGhub-Plugin sources"
+    },
+    {
+      "full_name": "baohuyinsi/maccms",
+      "html_url": "https://github.com/baohuyinsi/maccms",
+      "stars": 0,
+      "updated_at": "2026-12-16T17:48:28Z",
+      "description": "none"
+    },
+    {
+      "full_name": "wangluoba12/maccms",
+      "html_url": "https://github.com/wangluoba12/maccms",
+      "stars": 0,
+      "updated_at": "2026-12-14T13:01:14Z",
+      "description": ""
+    },
+    {
+      "full_name": "maccms2023/maccms2023.github.io",
+      "html_url": "https://github.com/maccms2023/maccms2023.github.io",
+      "stars": 0,
+      "updated_at": "2026-12-13T16:29:58Z",
+      "description": "Personal GitHub Pages website"
+    },
+    {
+      "full_name": "combomax/okcinema-maccms-v10-ui",
+      "html_url": "https://github.com/combomax/okcinema-maccms-v10-ui",
+      "stars": 0,
+      "updated_at": "2026-12-09T07:27:27Z",
+      "description": "时空影院 MacCMS V10 定制模板与本地集成演示服务"
+    },
+    {
+      "full_name": "cccjt/film",
+      "html_url": "https://github.com/cccjt/film",
+      "stars": 0,
+      "updated_at": "2026-12-09T00:12:27Z",
+      "description": "电影采集与在线播放服务：FastAPI + MySQL，内置 MacCMS 资源站采集引擎（全量/增量、播放地址校验）、迷你后台、深色系电影站与 Android TV 客户端"
+    },
+    {
+      "full_name": "DIAN-115/dian115-daily-signin",
+      "html_url": "https://github.com/DIAN-115/dian115-daily-signin",
+      "stars": 0,
+      "updated_at": "2026-12-03T04:41:06Z",
+      "description": "DIAN115 v3 多账号每日签到助手：AI/JSON、MacCMS 与聚影账号 API 适配。"
+    },
+    {
+      "full_name": "liuzhenwu593-droid/movie-app",
+      "html_url": "https://github.com/liuzhenwu593-droid/movie-app",
+      "stars": 0,
+      "updated_at": "2026-12-02T14:27:40Z",
+      "description": "影视 - drama/movie aggregator (Flutter, MacCMS V10 multi-source)"
+    },
+    {
+      "full_name": "yummbreaklegsquad/maccms11",
+      "html_url": "https://github.com/yummbreaklegsquad/maccms11",
+      "stars": 0,
+      "updated_at": "2026-11-30T01:45:01Z",
+      "description": ""
+    },
+    {
+      "full_name": "1462316579/maccms10-go",
+      "html_url": "https://github.com/1462316579/maccms10-go",
+      "stars": 0,
+      "updated_at": "2026-11-29T18:04:09Z",
+      "description": ""
+    },
+    {
+      "full_name": "iehong/libretv-app",
+      "html_url": "https://github.com/iehong/libretv-app",
+      "stars": 0,
+      "updated_at": "2026-11-13T12:18:45Z",
+      "description": "把任意苹果 CMS（MacCMS）接口变成可用的手机 App。基于 Expo + React Native 的开源客户端：多站点搜索、HLS 播放、续播、收藏与本地历史。不内置任何站点或影片资源，内容由使用者自行添加。"
+    },
+    {
+      "full_name": "ApiHuaQiPro/maccms.java",
+      "html_url": "https://github.com/ApiHuaQiPro/maccms.java",
+      "stars": 0,
+      "updated_at": "2026-11-03T06:40:21Z",
+      "description": ""
+    },
+    {
+      "full_name": "zxpzxp520/maccms-template",
+      "html_url": "https://github.com/zxpzxp520/maccms-template",
+      "stars": 0,
+      "updated_at": "2026-10-27T03:08:41Z",
+      "description": ""
+    },
+    {
+      "full_name": "wpfseo/maccms-themes",
+      "html_url": "https://github.com/wpfseo/maccms-themes",
+      "stars": 0,
+      "updated_at": "2026-10-23T03:18:53Z",
+      "description": ""
+    },
+    {
+      "full_name": "m15136089189-creator/ai-maccms-template",
+      "html_url": "https://github.com/m15136089189-creator/ai-maccms-template",
+      "stars": 0,
+      "updated_at": "2026-10-20T02:18:59Z",
+      "description": ""
+    },
+    {
+      "full_name": "93951070/-cms-java",
+      "html_url": "https://github.com/93951070/-cms-java",
+      "stars": 0,
+      "updated_at": "2026-09-06T07:37:59Z",
+      "description": "MacCMS 内容管理系统 Java 版：基于 Beetl 模板迁移的前后台源码"
+    },
+    {
+      "full_name": "lechance/maccms11",
+      "html_url": "https://github.com/lechance/maccms11",
+      "stars": 0,
+      "updated_at": "2026-09-03T12:37:13Z",
+      "description": ""
+    }
+  ]
+}
