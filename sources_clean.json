@@ -248,10 +248,6 @@
     "api": "https://fqzy.me/api.php/provide/vod/"
   },
   {
-    "name": "hong.hgyx.vip",
-    "api": "https://hong.hgyx.vip/api.php/provide/vod"
-  },
-  {
     "name": "hsckzy.xyz",
     "api": "https://hsckzy.xyz/api.php/provide/vod"
   },
@@ -318,5 +314,9 @@
   {
     "name": "yonghu.ffzyapi8.com",
     "api": "https://yonghu.ffzyapi8.com/api.php/provide/vod/from/ffm3u8/at/json"
+  },
+  {
+    "name": "api.xiaojizy.live",
+    "api": "https://api.xiaojizy.live/provide/vod"
   }
 ]
