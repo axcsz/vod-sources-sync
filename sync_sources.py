@@ -29,7 +29,7 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.
 CTX = ssl.create_default_context()
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
-URL_RE = re.compile(r'https?://[A-Za-z0-9._~:/?#\[\]@!$&\'()*+,;=%-]+')
+URL_RE = re.compile(r'https?://[A-Za-z0-9._~:/?#@!$&\'()*+,;=%-]+')
 API_KEYWORDS = ("provide/vod", "apijson.php", "api/json", "api_mac_m3u8", "apijson_vod")
 SKIP_HOST_WORDS = ("sex", "heiliao", "gav", "porn", "xiangjiao", "91jp", "souav", "example.com", "localhost")
 SEARCH_QUERIES = [
@@ -59,17 +59,26 @@ def http_get(url, timeout=14, max_bytes=3_000_000):
 
 def norm(u):
     """折叠 /from/xxx、/at/json 等路径变体，得到同源唯一键。"""
-    p = urllib.parse.urlparse(u.split("?")[0])
-    path = re.split(r'/(?:from|at|type|t)(?=/|$)', p.path)[0].rstrip("/")
-    return ((p.hostname or "").lower() + path).rstrip("/")
+    try:
+        p = urllib.parse.urlparse(u.split("?")[0])
+        path = re.split(r'/(?:from|at|type|t)(?=/|$)', p.path)[0].rstrip("/")
+        return ((p.hostname or "").lower() + path).rstrip("/")
+    except ValueError:
+        return u.split("?")[0].rstrip("/")
 
 
 def valid_url(u):
-    p = urllib.parse.urlparse(u)
-    h = (p.hostname or "").lower()
+    if "[" in u or "]" in u or "?" in u:
+        return False
+    try:
+        p = urllib.parse.urlparse(u)
+        h = (p.hostname or "").lower()
+    except ValueError:
+        return False
     return (bool(h) and h not in ("localhost", "127.0.0.1")
+            and not re.fullmatch(r'[0-9a-f:]+', h)
             and not any(w in h for w in SKIP_HOST_WORDS)
-            and "?" not in u and any(k in u for k in API_KEYWORDS))
+            and any(k in u for k in API_KEYWORDS))
 
 
 def discover_repos():
