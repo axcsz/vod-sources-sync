@@ -188,10 +188,6 @@
     "api": "https://api.okzyw.net/api.php/provide/vod"
   },
   {
-    "name": "api.vnzyz.com",
-    "api": "https://api.vnzyz.com/api.php/provide/vod/"
-  },
-  {
     "name": "api.wsyzy.net",
     "api": "https://api.wsyzy.net/api.php/provide/vod"
   },

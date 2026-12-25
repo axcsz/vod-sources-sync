@@ -1,5 +1,35 @@
 {
   "repos": [
+    "zjhstack/mytv-sources",
+    "smallniangao/tvbox",
+    "Ws7adc/CYTV",
+    "xixihhhh/hotclip",
+    "arixbit/xiaomu-desktop",
+    "mytv2026/ysc-config",
+    "zw-g/LibreTV-AndroidTV",
+    "darkingfall/tvbox-config",
+    "ingriddaleusag-dotcom/Koreplay",
+    "xiqiuqiu/KatelyaTVLocal",
+    "davis317/vod-hub",
+    "HF208/muguang-desktop-tvbox",
+    "kenzhao11/kanju-clone",
+    "lishuncai8881/TVBox",
+    "kidd365/gizlet-libretv",
+    "ZJUCao/LibreTV-Sources",
+    "Sa1koro/yingzhou",
+    "zc1230/tvbox-py",
+    "camille3344520/gugaart",
+    "172137385/tvbox-config",
+    "themonument/libretv_source",
+    "LIMIN0629/libretv-sources",
+    "hw2555/libretv-subscription",
+    "kun-5201/limi-personal",
+    "yuanjs407/libretv-sources",
+    "weitestwei/libretv",
+    "pantengyao2/PTY-libretv-sources",
+    "Lyming1207/LibreTV-e6cc6",
+    "XAzusaX/libretv-settings",
+    "quan666ss/MacCMS-Metadata-Project",
     "jiusanzhou/tvbox",
     "ITISLILIA/PCR",
     "RiverFlowsInUUU/rex-maccms",
@@ -271,6 +301,216 @@
     "Stardm0/MoonTV"
   ],
   "meta": [
+    {
+      "full_name": "zjhstack/mytv-sources",
+      "html_url": "https://github.com/zjhstack/mytv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-25T07:15:57Z",
+      "description": "个人自用 TVBox/MyDouyin 片源清单（公网订阅用）"
+    },
+    {
+      "full_name": "smallniangao/tvbox",
+      "html_url": "https://github.com/smallniangao/tvbox",
+      "stars": 4,
+      "updated_at": "2026-12-25T07:15:07Z",
+      "description": "影视源接口地址分享 影视仓配置接口大全 TVBox仓库地址源 接口地址 订阅源 Catbox 蜂蜜影视 地址源 订阅接口地址"
+    },
+    {
+      "full_name": "Ws7adc/CYTV",
+      "html_url": "https://github.com/Ws7adc/CYTV",
+      "stars": 0,
+      "updated_at": "2026-12-25T07:11:55Z",
+      "description": "CYTV - 免费在线视频聚合搜索与观看平台，基于 LibreTV (AGPL-3.0) 定制，空壳版不内置片源"
+    },
+    {
+      "full_name": "xixihhhh/hotclip",
+      "html_url": "https://github.com/xixihhhh/hotclip",
+      "stars": 616,
+      "updated_at": "2026-12-25T07:09:42Z",
+      "description": "免费开源的 AI 剪辑 / 直播切片工具:长视频、直播回放、播客一键切成爆款竖屏短视频,直发抖音/快手/B站/小红书/视频号——AI 找高光金句、弹幕热度进爆点判断、自动加字幕、横屏转竖屏,本地运行无水印不上传 | Free open-so"
+    },
+    {
+      "full_name": "arixbit/xiaomu-desktop",
+      "html_url": "https://github.com/arixbit/xiaomu-desktop",
+      "stars": 216,
+      "updated_at": "2026-12-25T07:08:08Z",
+      "description": "小幕：一个入口，聚合你的所有片源。简洁好用的桌面影视播放器。"
+    },
+    {
+      "full_name": "mytv2026/ysc-config",
+      "html_url": "https://github.com/mytv2026/ysc-config",
+      "stars": 0,
+      "updated_at": "2026-12-25T07:02:31Z",
+      "description": "影视仓站源配置备份"
+    },
+    {
+      "full_name": "zw-g/LibreTV-AndroidTV",
+      "html_url": "https://github.com/zw-g/LibreTV-AndroidTV",
+      "stars": 0,
+      "updated_at": "2026-12-25T06:40:07Z",
+      "description": "LibreTV 安卓电视版：遥控器友好的 LibreTV 分支（豆瓣筛选、拼音搜索、点了就播自动挑线路、直播频道库），附给 AI agent 的安装说明 INSTALL.md。Remote-friendly Android TV fork "
+    },
+    {
+      "full_name": "darkingfall/tvbox-config",
+      "html_url": "https://github.com/darkingfall/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-25T06:38:59Z",
+      "description": "Static config file served via GitHub Pages"
+    },
+    {
+      "full_name": "ingriddaleusag-dotcom/Koreplay",
+      "html_url": "https://github.com/ingriddaleusag-dotcom/Koreplay",
+      "stars": 416,
+      "updated_at": "2026-12-25T06:32:40Z",
+      "description": "基于 Kotlin 与 Jetpack Compose 构建的原生 Android 媒体播放器，兼容 TVBox 配置，支持按需插件与多端追剧同步。满 888 Star 解锁 PC 端开源。"
+    },
+    {
+      "full_name": "xiqiuqiu/KatelyaTVLocal",
+      "html_url": "https://github.com/xiqiuqiu/KatelyaTVLocal",
+      "stars": 2,
+      "updated_at": "2026-12-25T06:25:21Z",
+      "description": "ReelFind - 基于MoonTV二开的项目，增加了节点定期测速，优选播放地址，AI找片特性等。"
+    },
+    {
+      "full_name": "davis317/vod-hub",
+      "html_url": "https://github.com/davis317/vod-hub",
+      "stars": 0,
+      "updated_at": "2026-12-25T06:14:27Z",
+      "description": "影视片源路由与 TVBox 配置仓（自动体检、自动发布）"
+    },
+    {
+      "full_name": "HF208/muguang-desktop-tvbox",
+      "html_url": "https://github.com/HF208/muguang-desktop-tvbox",
+      "stars": 14,
+      "updated_at": "2026-12-25T06:13:18Z",
+      "description": "暮光桌面版TVBox：基于TVBox打造的跨平台影视播放工具，支持多源聚合、在线观影、投屏播放。界面简洁流畅，配置灵活自定义，让高清影视触手可及。开源免费，持续更新。"
+    },
+    {
+      "full_name": "kenzhao11/kanju-clone",
+      "html_url": "https://github.com/kenzhao11/kanju-clone",
+      "stars": 0,
+      "updated_at": "2026-12-25T06:11:33Z",
+      "description": "看剧AI 风格影视目录站（纯前端复刻，示例数据，无片源）"
+    },
+    {
+      "full_name": "lishuncai8881/TVBox",
+      "html_url": "https://github.com/lishuncai8881/TVBox",
+      "stars": 11,
+      "updated_at": "2026-12-25T05:25:54Z",
+      "description": ""
+    },
+    {
+      "full_name": "kidd365/gizlet-libretv",
+      "html_url": "https://github.com/kidd365/gizlet-libretv",
+      "stars": 2,
+      "updated_at": "2026-12-25T05:05:45Z",
+      "description": "Handheld poster-wall discovery plus Baidu Netdisk, Quark Drive, and LibreTV playback for Gizlet OS"
+    },
+    {
+      "full_name": "ZJUCao/LibreTV-Sources",
+      "html_url": "https://github.com/ZJUCao/LibreTV-Sources",
+      "stars": 0,
+      "updated_at": "2026-12-25T04:20:23Z",
+      "description": "个人维护的 LibreTV 影视及直播数据源"
+    },
+    {
+      "full_name": "Sa1koro/yingzhou",
+      "html_url": "https://github.com/Sa1koro/yingzhou",
+      "stars": 17,
+      "updated_at": "2026-12-25T04:07:37Z",
+      "description": "映舟 Yingzhou · One boat, all streams. 兼容 TVBox 订阅与蜘蛛协议的全平台影视客户端：Windows · macOS · Linux · Android · Android TV，手机即遥控器，引擎可"
+    },
+    {
+      "full_name": "zc1230/tvbox-py",
+      "html_url": "https://github.com/zc1230/tvbox-py",
+      "stars": 14,
+      "updated_at": "2026-12-25T02:30:05Z",
+      "description": "TVBox / 影视仓 / FongMi Python 在线源（py spider），分类托管，可导入基于 TVBox 的软件｜最近更新 2026-12-25：新增[影视]番茄酱、[影视]半月 共2个源，删除: [18+][瑟影]一直看、["
+    },
+    {
+      "full_name": "camille3344520/gugaart",
+      "html_url": "https://github.com/camille3344520/gugaart",
+      "stars": 22,
+      "updated_at": "2026-12-25T02:24:10Z",
+      "description": "咕嘎画报：开源的第三方 Emby 客户端，支持安卓手机、安卓电视、Windows、macOS 和 iPhone，另有 TVBox 版。弹幕与中文字幕自动匹配。Kotlin + Compose Multiplatform。"
+    },
+    {
+      "full_name": "172137385/tvbox-config",
+      "html_url": "https://github.com/172137385/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-25T01:49:05Z",
+      "description": "影视仓配置与直播订阅"
+    },
+    {
+      "full_name": "themonument/libretv_source",
+      "html_url": "https://github.com/themonument/libretv_source",
+      "stars": 0,
+      "updated_at": "2026-12-24T22:24:27Z",
+      "description": ""
+    },
+    {
+      "full_name": "LIMIN0629/libretv-sources",
+      "html_url": "https://github.com/LIMIN0629/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-24T17:29:59Z",
+      "description": "LibreTV 高清点播源订阅文件（1080P 精选，无 720P 源）"
+    },
+    {
+      "full_name": "hw2555/libretv-subscription",
+      "html_url": "https://github.com/hw2555/libretv-subscription",
+      "stars": 0,
+      "updated_at": "2026-12-24T17:19:05Z",
+      "description": ""
+    },
+    {
+      "full_name": "kun-5201/limi-personal",
+      "html_url": "https://github.com/kun-5201/limi-personal",
+      "stars": 1,
+      "updated_at": "2026-12-24T16:56:00Z",
+      "description": "limi 个人版（animerep 私有分支）：含 LibreTV 只接源功能，代码私有不公开；IPA 经 kun 软件源分发"
+    },
+    {
+      "full_name": "yuanjs407/libretv-sources",
+      "html_url": "https://github.com/yuanjs407/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-24T15:20:56Z",
+      "description": ""
+    },
+    {
+      "full_name": "weitestwei/libretv",
+      "html_url": "https://github.com/weitestwei/libretv",
+      "stars": 0,
+      "updated_at": "2026-12-24T12:47:29Z",
+      "description": ""
+    },
+    {
+      "full_name": "pantengyao2/PTY-libretv-sources",
+      "html_url": "https://github.com/pantengyao2/PTY-libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-24T09:58:07Z",
+      "description": "libretv-sources"
+    },
+    {
+      "full_name": "Lyming1207/LibreTV-e6cc6",
+      "html_url": "https://github.com/Lyming1207/LibreTV-e6cc6",
+      "stars": 0,
+      "updated_at": "2026-12-24T09:27:50Z",
+      "description": ""
+    },
+    {
+      "full_name": "XAzusaX/libretv-settings",
+      "html_url": "https://github.com/XAzusaX/libretv-settings",
+      "stars": 0,
+      "updated_at": "2026-12-24T09:14:23Z",
+      "description": ""
+    },
+    {
+      "full_name": "quan666ss/MacCMS-Metadata-Project",
+      "html_url": "https://github.com/quan666ss/MacCMS-Metadata-Project",
+      "stars": 0,
+      "updated_at": "2026-12-24T09:02:21Z",
+      "description": ""
+    },
     {
       "full_name": "jiusanzhou/tvbox",
       "html_url": "https://github.com/jiusanzhou/tvbox",
