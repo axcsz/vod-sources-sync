@@ -314,5 +314,17 @@
   {
     "name": "api.xiaojizy.live",
     "api": "https://api.xiaojizy.live/provide/vod"
+  },
+  {
+    "name": "api.vnzyz.com",
+    "api": "https://api.vnzyz.com/api.php/provide/vod/"
+  },
+  {
+    "name": "cmsyun2.qijiyun.vip",
+    "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/"
+  },
+  {
+    "name": "qp.69mini.com",
+    "api": "http://qp.69mini.com/api.php/provide/vod"
   }
 ]

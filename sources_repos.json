@@ -1,5 +1,37 @@
 {
   "repos": [
+    "q1433031046-ship-it/HGhub-Plus",
+    "jxzy999/TVBoxOS-Config",
+    "eduair94/trama",
+    "Wingless325/kanfan-sources",
+    "stanatny/LibreTV-TV-App",
+    "data-x-api/kuaishou-api",
+    "data-x-api/bilibili-api",
+    "data-x-api/weibo-api",
+    "data-x-api/zhihu-api",
+    "data-x-api/wechat-channels-api",
+    "data-x-api/xiaohongshu-api",
+    "data-x-api/ecommerce-data-api",
+    "data-x-api/douyin-api",
+    "Johnkee2/tvbox-config",
+    "tribar218/libretv-sources",
+    "leohenshuai/rex-widgets",
+    "Moonhan2025/Vela-player",
+    "dykx2026/LibreTV-local",
+    "Vayne-bit/LibreTV-App",
+    "james033872/LibreTV",
+    "Weidon1998/libretv-sources",
+    "power721/atv-player",
+    "asxs123/mytvboxlist",
+    "b3pio/LibreTVTools",
+    "xiaobin7902-dotcom/LibreTV-3c2a6",
+    "Ricardo-mao/libretv-sources",
+    "woniuxs/TVBOX",
+    "liushihao666141/LibreTV-6bd43",
+    "TrueEyes9910/libretv-sources",
+    "winnyhz1234/tvbox-subscription",
+    "longxiang9288-cyber/tvbox-config",
+    "ElioWeng/libretv-fixed",
     "zjhstack/mytv-sources",
     "smallniangao/tvbox",
     "Ws7adc/CYTV",
@@ -267,40 +299,233 @@
     "enginJie/miraplay-mega",
     "Tonyhilo/capyplayer-widgets",
     "93951070/-cms-java",
-    "lechance/maccms11",
-    "NotPeppa/simplecms",
-    "tianshu1321/maccms_vodpaste_module_package",
-    "tianshu1321/maccms_vodpaste_api_package",
-    "ZxxXinI/online-video",
-    "YJHxx2561/moontv-config",
-    "chimianswo0/LunaTV-config",
-    "songjunw/moontv-config",
-    "JE668/LunaTV-config-to-OmniBox-config",
-    "gxnas/666zmy-MoonTV-config",
-    "yyssti/moontv-config",
-    "kalisgp-cmyk/MyTV-config",
-    "zh11201120/moontv-config",
-    "yszysTV/lunatv_config",
-    "miaomi9/moontv-config",
-    "SoYeonQwQ/LunaTV-config-zeabur",
-    "JE668/LunaTV-config-to-KVideo-config",
-    "eplay6/LunaTV-config",
-    "jiujiusadadas/MoonTV-config",
-    "adamvonvon/LunaTV-config",
-    "hailowell/MoonTvConfig",
-    "wesmile8/moontv-config",
-    "Moontvoi/Moontvoi",
-    "Yesbaiwan/OuonnkiTV-Source",
-    "longge83/tvbox-merged",
-    "hgtuj5688/tvbox-desktop",
-    "tongmaoa/LunaTV-config",
-    "shijianus/moontv-source",
-    "thevip001/tvbox-agg",
-    "katelya77/KatelyaTV",
-    "hululu007/yangmi2026",
-    "Stardm0/MoonTV"
+    "lechance/maccms11"
   ],
   "meta": [
+    {
+      "full_name": "q1433031046-ship-it/HGhub-Plus",
+      "html_url": "https://github.com/q1433031046-ship-it/HGhub-Plus",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:53:36Z",
+      "description": "HGhub Plus · 非官方 Windows 播放器增强版，支持待看队列、画面旋转与声明式界面模组。不含片源插件。Unofficial Windows enhancements for HGhub."
+    },
+    {
+      "full_name": "jxzy999/TVBoxOS-Config",
+      "html_url": "https://github.com/jxzy999/TVBoxOS-Config",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:44:46Z",
+      "description": ""
+    },
+    {
+      "full_name": "eduair94/trama",
+      "html_url": "https://github.com/eduair94/trama",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:44:04Z",
+      "description": "Public site on mental health in Uruguay: free help lines, rights, services, benefits and news with their sources. Open A"
+    },
+    {
+      "full_name": "Wingless325/kanfan-sources",
+      "html_url": "https://github.com/Wingless325/kanfan-sources",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:33:08Z",
+      "description": "看番 KanFan 的官方源仓库：正版平台入口、视频/小说/短片声明式规则源与源模板，可由看番从 GitHub 直接更新。"
+    },
+    {
+      "full_name": "stanatny/LibreTV-TV-App",
+      "html_url": "https://github.com/stanatny/LibreTV-TV-App",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:32:36Z",
+      "description": "LibreTV 客厅版，为自建 LibreTV 打造的中英双语 Android TV 客户端，支持遥控器操作、收藏、断点续播和自动连播。 | An independent Android TV client for self-hosted "
+    },
+    {
+      "full_name": "data-x-api/kuaishou-api",
+      "html_url": "https://github.com/data-x-api/kuaishou-api",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:26:08Z",
+      "description": "快手数据采集接口：视频搜索、用户作品列表、评论、快手热榜、视频转文字，不用登录，按次付费，出错不收费 / Kuaishou API"
+    },
+    {
+      "full_name": "data-x-api/bilibili-api",
+      "html_url": "https://github.com/data-x-api/bilibili-api",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:26:05Z",
+      "description": "B站数据采集接口：视频搜索、详情、评论、弹幕、UP 主全部作品、视频转文字，不用登录，按次付费，出错不收费 / Bilibili API"
+    },
+    {
+      "full_name": "data-x-api/weibo-api",
+      "html_url": "https://github.com/data-x-api/weibo-api",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:26:00Z",
+      "description": "微博数据采集接口：微博搜索、详情、评论、转发、热搜榜、用户，不用登录，按次付费，出错不收费 / Weibo API"
+    },
+    {
+      "full_name": "data-x-api/zhihu-api",
+      "html_url": "https://github.com/data-x-api/zhihu-api",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:25:55Z",
+      "description": "知乎数据采集接口：问题、回答、文章、评论、知乎热榜、用户，不用登录，按次付费，出错不收费 / Zhihu API"
+    },
+    {
+      "full_name": "data-x-api/wechat-channels-api",
+      "html_url": "https://github.com/data-x-api/wechat-channels-api",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:25:51Z",
+      "description": "视频号数据采集接口：按名字找账号，取全部作品、评论、点赞转发数、直播回放，不用扫码登录，按次付费，出错不收费 / WeChat Channels API"
+    },
+    {
+      "full_name": "data-x-api/xiaohongshu-api",
+      "html_url": "https://github.com/data-x-api/xiaohongshu-api",
+      "stars": 2,
+      "updated_at": "2026-12-26T06:25:47Z",
+      "description": "小红书数据采集接口：笔记搜索、全文、评论、博主全部笔记、蒲公英报价、关键词指数，不用登录，按次付费，出错不收费 / Xiaohongshu (RedNote) API"
+    },
+    {
+      "full_name": "data-x-api/ecommerce-data-api",
+      "html_url": "https://github.com/data-x-api/ecommerce-data-api",
+      "stars": 1,
+      "updated_at": "2026-12-26T06:25:44Z",
+      "description": "商品数据采集接口：查淘宝、京东、1688、闲鱼、亚马逊、eBay、Temu、Shopee 的商品、价格和评价，按平台比价，导出 CSV / E-commerce data API for product search, prices and"
+    },
+    {
+      "full_name": "data-x-api/douyin-api",
+      "html_url": "https://github.com/data-x-api/douyin-api",
+      "stars": 1,
+      "updated_at": "2026-12-26T06:25:30Z",
+      "description": "抖音数据采集接口：视频搜索、评论、播放量、账号全部作品、抖音指数（巨量算数）、星图达人报价，不用登录，按次付费，出错不收费 / Douyin API"
+    },
+    {
+      "full_name": "Johnkee2/tvbox-config",
+      "html_url": "https://github.com/Johnkee2/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-26T06:15:15Z",
+      "description": "connect personal tvbox"
+    },
+    {
+      "full_name": "tribar218/libretv-sources",
+      "html_url": "https://github.com/tribar218/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-26T05:28:25Z",
+      "description": ""
+    },
+    {
+      "full_name": "leohenshuai/rex-widgets",
+      "html_url": "https://github.com/leohenshuai/rex-widgets",
+      "stars": 0,
+      "updated_at": "2026-12-26T05:21:08Z",
+      "description": "Rex 模块合集：HGhub 片源转换（18 个）+ .rex 订阅清单"
+    },
+    {
+      "full_name": "Moonhan2025/Vela-player",
+      "html_url": "https://github.com/Moonhan2025/Vela-player",
+      "stars": 5,
+      "updated_at": "2026-12-26T05:13:56Z",
+      "description": "Vela — 片源无关 × 弹幕永存 × 画质越级的 Windows 看番播放器（Flutter + libmpv + AnimeJaNai/RIFE）"
+    },
+    {
+      "full_name": "dykx2026/LibreTV-local",
+      "html_url": "https://github.com/dykx2026/LibreTV-local",
+      "stars": 0,
+      "updated_at": "2026-12-26T05:08:59Z",
+      "description": "LibreTV v2.24.0 本地一键包（Windows）：回环绑定 + 密码登录 + HLS 分片并发预取加速器。AGPL-3.0"
+    },
+    {
+      "full_name": "Vayne-bit/LibreTV-App",
+      "html_url": "https://github.com/Vayne-bit/LibreTV-App",
+      "stars": 6,
+      "updated_at": "2026-12-26T03:32:12Z",
+      "description": ""
+    },
+    {
+      "full_name": "james033872/LibreTV",
+      "html_url": "https://github.com/james033872/LibreTV",
+      "stars": 0,
+      "updated_at": "2026-12-26T01:58:22Z",
+      "description": ""
+    },
+    {
+      "full_name": "Weidon1998/libretv-sources",
+      "html_url": "https://github.com/Weidon1998/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-26T01:48:22Z",
+      "description": "LibreTV / TVBox 源配置文件（点播+直播）"
+    },
+    {
+      "full_name": "power721/atv-player",
+      "html_url": "https://github.com/power721/atv-player",
+      "stars": 45,
+      "updated_at": "2026-12-26T01:42:12Z",
+      "description": "alist-tvbox 桌面播放器"
+    },
+    {
+      "full_name": "asxs123/mytvboxlist",
+      "html_url": "https://github.com/asxs123/mytvboxlist",
+      "stars": 28,
+      "updated_at": "2026-12-26T01:29:06Z",
+      "description": "自用搜集tvbox源"
+    },
+    {
+      "full_name": "b3pio/LibreTVTools",
+      "html_url": "https://github.com/b3pio/LibreTVTools",
+      "stars": 0,
+      "updated_at": "2026-12-26T01:09:21Z",
+      "description": "Free, open-source desktop app for Android TV, Google TV and Fire TV. Debloat it, speed it up, install apps, swap the hom"
+    },
+    {
+      "full_name": "xiaobin7902-dotcom/LibreTV-3c2a6",
+      "html_url": "https://github.com/xiaobin7902-dotcom/LibreTV-3c2a6",
+      "stars": 0,
+      "updated_at": "2026-12-26T00:47:14Z",
+      "description": ""
+    },
+    {
+      "full_name": "Ricardo-mao/libretv-sources",
+      "html_url": "https://github.com/Ricardo-mao/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-25T22:36:27Z",
+      "description": ""
+    },
+    {
+      "full_name": "woniuxs/TVBOX",
+      "html_url": "https://github.com/woniuxs/TVBOX",
+      "stars": 12,
+      "updated_at": "2026-12-25T15:56:23Z",
+      "description": ""
+    },
+    {
+      "full_name": "liushihao666141/LibreTV-6bd43",
+      "html_url": "https://github.com/liushihao666141/LibreTV-6bd43",
+      "stars": 0,
+      "updated_at": "2026-12-25T15:48:28Z",
+      "description": ""
+    },
+    {
+      "full_name": "TrueEyes9910/libretv-sources",
+      "html_url": "https://github.com/TrueEyes9910/libretv-sources",
+      "stars": 0,
+      "updated_at": "2026-12-25T14:04:33Z",
+      "description": ""
+    },
+    {
+      "full_name": "winnyhz1234/tvbox-subscription",
+      "html_url": "https://github.com/winnyhz1234/tvbox-subscription",
+      "stars": 0,
+      "updated_at": "2026-12-25T13:20:50Z",
+      "description": "TVBox subscription exported from local LibreTV"
+    },
+    {
+      "full_name": "longxiang9288-cyber/tvbox-config",
+      "html_url": "https://github.com/longxiang9288-cyber/tvbox-config",
+      "stars": 0,
+      "updated_at": "2026-12-25T11:14:42Z",
+      "description": ""
+    },
+    {
+      "full_name": "ElioWeng/libretv-fixed",
+      "html_url": "https://github.com/ElioWeng/libretv-fixed",
+      "stars": 0,
+      "updated_at": "2026-12-25T07:47:01Z",
+      "description": "LibreTV 修复版：PWA Service Worker、弱密码拒绝、TRUST_PROXY 限流、源配置逐项容错（基于 LibreSpark/LibreTV ce253b7）"
+    },
     {
       "full_name": "zjhstack/mytv-sources",
       "html_url": "https://github.com/zjhstack/mytv-sources",
@@ -2305,250 +2530,6 @@
       "stars": 0,
       "updated_at": "2026-09-03T12:37:13Z",
       "description": ""
-    },
-    {
-      "full_name": "NotPeppa/simplecms",
-      "html_url": "https://github.com/NotPeppa/simplecms",
-      "stars": 2,
-      "updated_at": "2026-08-22T15:34:41Z",
-      "description": "因为maccms投毒，所以参考maccms，做了个新的"
-    },
-    {
-      "full_name": "tianshu1321/maccms_vodpaste_module_package",
-      "html_url": "https://github.com/tianshu1321/maccms_vodpaste_module_package",
-      "stars": 0,
-      "updated_at": "2026-08-21T11:01:05Z",
-      "description": ""
-    },
-    {
-      "full_name": "tianshu1321/maccms_vodpaste_api_package",
-      "html_url": "https://github.com/tianshu1321/maccms_vodpaste_api_package",
-      "stars": 0,
-      "updated_at": "2026-08-21T10:56:35Z",
-      "description": ""
-    },
-    {
-      "full_name": "ZxxXinI/online-video",
-      "html_url": "https://github.com/ZxxXinI/online-video",
-      "stars": 1,
-      "updated_at": "2026-08-09T08:13:48Z",
-      "description": "响应式在线影院：MacCMS 多线路、热播推荐与 HLS 播放"
-    },
-    {
-      "full_name": "YJHxx2561/moontv-config",
-      "html_url": "https://github.com/YJHxx2561/moontv-config",
-      "stars": 0,
-      "updated_at": "2026-07-28T12:54:09Z",
-      "description": ""
-    },
-    {
-      "full_name": "chimianswo0/LunaTV-config",
-      "html_url": "https://github.com/chimianswo0/LunaTV-config",
-      "stars": 0,
-      "updated_at": "2026-07-27T10:33:42Z",
-      "description": ""
-    },
-    {
-      "full_name": "songjunw/moontv-config",
-      "html_url": "https://github.com/songjunw/moontv-config",
-      "stars": 0,
-      "updated_at": "2026-07-08T03:17:41Z",
-      "description": "config.json"
-    },
-    {
-      "full_name": "JE668/LunaTV-config-to-OmniBox-config",
-      "html_url": "https://github.com/JE668/LunaTV-config-to-OmniBox-config",
-      "stars": 20,
-      "updated_at": "2026-06-14T08:10:01Z",
-      "description": "make LunaTV-config.json transfer to OmniBox-config.json"
-    },
-    {
-      "full_name": "gxnas/666zmy-MoonTV-config",
-      "html_url": "https://github.com/gxnas/666zmy-MoonTV-config",
-      "stars": 7,
-      "updated_at": "2026-06-03T02:44:52Z",
-      "description": "MoonTV-config"
-    },
-    {
-      "full_name": "yyssti/moontv-config",
-      "html_url": "https://github.com/yyssti/moontv-config",
-      "stars": 0,
-      "updated_at": "2026-05-07T15:09:35Z",
-      "description": ""
-    },
-    {
-      "full_name": "kalisgp-cmyk/MyTV-config",
-      "html_url": "https://github.com/kalisgp-cmyk/MyTV-config",
-      "stars": 0,
-      "updated_at": "2026-04-30T14:28:00Z",
-      "description": "LunaTV For MoonTV - config "
-    },
-    {
-      "full_name": "zh11201120/moontv-config",
-      "html_url": "https://github.com/zh11201120/moontv-config",
-      "stars": 0,
-      "updated_at": "2026-03-22T08:40:16Z",
-      "description": "moontv-config"
-    },
-    {
-      "full_name": "yszysTV/lunatv_config",
-      "html_url": "https://github.com/yszysTV/lunatv_config",
-      "stars": 0,
-      "updated_at": "2026-03-12T15:51:00Z",
-      "description": ""
-    },
-    {
-      "full_name": "miaomi9/moontv-config",
-      "html_url": "https://github.com/miaomi9/moontv-config",
-      "stars": 0,
-      "updated_at": "2026-03-03T13:24:45Z",
-      "description": ""
-    },
-    {
-      "full_name": "SoYeonQwQ/LunaTV-config-zeabur",
-      "html_url": "https://github.com/SoYeonQwQ/LunaTV-config-zeabur",
-      "stars": 0,
-      "updated_at": "2026-02-09T14:11:22Z",
-      "description": ""
-    },
-    {
-      "full_name": "JE668/LunaTV-config-to-KVideo-config",
-      "html_url": "https://github.com/JE668/LunaTV-config-to-KVideo-config",
-      "stars": 2,
-      "updated_at": "2026-01-30T02:10:02Z",
-      "description": ""
-    },
-    {
-      "full_name": "eplay6/LunaTV-config",
-      "html_url": "https://github.com/eplay6/LunaTV-config",
-      "stars": 0,
-      "updated_at": "2026-01-19T23:51:49Z",
-      "description": ""
-    },
-    {
-      "full_name": "jiujiusadadas/MoonTV-config",
-      "html_url": "https://github.com/jiujiusadadas/MoonTV-config",
-      "stars": 0,
-      "updated_at": "2025-12-04T13:21:43Z",
-      "description": ""
-    },
-    {
-      "full_name": "adamvonvon/LunaTV-config",
-      "html_url": "https://github.com/adamvonvon/LunaTV-config",
-      "stars": 0,
-      "updated_at": "2025-11-10T14:57:59Z",
-      "description": ""
-    },
-    {
-      "full_name": "hailowell/MoonTvConfig",
-      "html_url": "https://github.com/hailowell/MoonTvConfig",
-      "stars": 12,
-      "updated_at": "2025-10-28T12:54:29Z",
-      "description": "MoonTv站点配置"
-    },
-    {
-      "full_name": "wesmile8/moontv-config",
-      "html_url": "https://github.com/wesmile8/moontv-config",
-      "stars": 0,
-      "updated_at": "2025-08-18T02:29:08Z",
-      "description": ""
-    },
-    {
-      "full_name": "Moontvoi/Moontvoi",
-      "html_url": "https://github.com/Moontvoi/Moontvoi",
-      "stars": 0,
-      "updated_at": "2022-01-16T18:00:59Z",
-      "description": "Config files for my GitHub profile."
-    },
-    {
-      "full_name": "Yesbaiwan/OuonnkiTV-Source",
-      "html_url": "https://github.com/Yesbaiwan/OuonnkiTV-Source",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "longge83/tvbox-merged",
-      "html_url": "https://github.com/longge83/tvbox-merged",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "hgtuj5688/tvbox-desktop",
-      "html_url": "https://github.com/hgtuj5688/tvbox-desktop",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "tongmaoa/LunaTV-config",
-      "html_url": "https://github.com/tongmaoa/LunaTV-config",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "shijianus/moontv-source",
-      "html_url": "https://github.com/shijianus/moontv-source",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "thevip001/tvbox-agg",
-      "html_url": "https://github.com/thevip001/tvbox-agg",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "katelya77/KatelyaTV",
-      "html_url": "https://github.com/katelya77/KatelyaTV",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "hululu007/yangmi2026",
-      "html_url": "https://github.com/hululu007/yangmi2026",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
-    },
-    {
-      "full_name": "Stardm0/MoonTV",
-      "html_url": "https://github.com/Stardm0/MoonTV",
-      "stars": 0,
-      "updated_at": "",
-      "description": "",
-      "language": null,
-      "archived": false,
-      "fork": false
     }
   ]
 }
